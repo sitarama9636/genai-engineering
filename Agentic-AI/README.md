@@ -1,3 +1,67 @@
+**************************************
+
+## Clone and Run the Project
+
+### 1. Clone the GitHub repository
+
+```bash
+git clone https://github.com/sitarama9636/genai-engineering.git
+```
+
+### 2. Navigate to the Agentic-AI project
+
+```bash
+cd genai-engineering/Agentic-AI
+```
+
+### 3. Install dependencies
+
+```bash
+uv sync
+```
+
+### 4. Configure environment variables
+
+For Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+For macOS/Linux:
+
+```bash
+cp .env.example .env
+```
+
+Update the `.env` file with your own Gemini and Google Cloud configuration. Ensure Vertex AI authentication and model access are configured.
+
+### 5. Run the application
+
+```bash
+uv run main.py
+```
+
+Select your preferred memory mode:
+
+- Option 1: No Memory
+- Option 2: Temporary Memory (RAM)
+- Option 3: Persistent Memory (SQLite)
+
+### 6. Update to the latest version (Optional)
+
+```bash
+git pull origin main
+uv sync
+```
+
+## GitHub Repository
+
+https://github.com/sitarama9636/genai-engineering/tree/main/Agentic-AI
+
+
+**************************************
+
 # Agentic AI – Calculator Agent
 
 A practical Agentic AI project demonstrating how an LLM can dynamically select tools, execute multi-step calculations and maintain conversation memory using LangChain, LangGraph and Google Gemini.
