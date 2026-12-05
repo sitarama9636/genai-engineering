@@ -1,0 +1,29 @@
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# SQLite database
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
